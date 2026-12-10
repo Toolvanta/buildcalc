@@ -1,4 +1,4 @@
-# Construction Calculator (buildcalc.netlify.app)
+# Construction Calculator (toolvanta-buildcalc.netlify.app)
 
 Construction Calculator is a free, browser-only set of quantity and cost tools for people building a house in Pakistan and the wider region: plot owners, small contractors, site supervisors and the family member who has to check the thekedar's estimate. It turns plot sizes, wall lengths, slab dimensions and bar diameters into bricks, cement bags, sand and steel, and then into rupees. This README is the build prompt: an AI agent handed only this file must be able to finish the site to a high standard.
 
@@ -7,7 +7,7 @@ Construction Calculator is a free, browser-only set of quantity and cost tools f
 | Item | Detail |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://buildcalc.netlify.app |
+| Live URL | https://toolvanta-buildcalc.netlify.app |
 | Category | E. Home, Building & Farm |
 | Sister projects | homecalc (Home Interior and Moving), solarcalc (Energy and Solar), farmcalc (Agriculture Tools) |
 | Local dev port | 4187 (`npm run dev`, http://localhost:4187) |
@@ -20,7 +20,7 @@ Construction Calculator is a free, browser-only set of quantity and cost tools f
 
 ## 2. Prompt for the AI agent
 
-You are building Construction Calculator at buildcalc.netlify.app: 15 calculators for planning and costing a house, mostly for Pakistani plot owners and small contractors, but useful anywhere bricks, cement, sand and steel bars are used. One tool, the Land unit converter at `/`, is finished. Your job is to finish the other 14, apply the identity in section 5, translate the site into 10 languages, and make every page rank.
+You are building Construction Calculator at toolvanta-buildcalc.netlify.app: 15 calculators for planning and costing a house, mostly for Pakistani plot owners and small contractors, but useful anywhere bricks, cement, sand and steel bars are used. One tool, the Land unit converter at `/`, is finished. Your job is to finish the other 14, apply the identity in section 5, translate the site into 10 languages, and make every page rank.
 
 The users are not engineers. They have a plot size in marla, a drawing from a draughtsman, and a quote from a thekedar they do not fully trust. They want three things: a quantity they can order (how many bricks, how many 50 kg bags, how many kg of 12 mm sariya), a cost they can compare with the quote, and a way to show the working to someone else. Every result must therefore show its method, its assumptions (mix ratio, wastage, brick size) and a breakdown that can be printed or shared as a link.
 
@@ -521,7 +521,7 @@ English stays at the root. Ten more locales use path prefixes: `es` Spanish, `pt
 ## 7. Technical SEO
 
 - **Rendering:** static export. H1, intro, method, steps, FAQ, related links and JSON-LD render at build time in the server `page.tsx`; the calculator and canvas are client islands. With JavaScript off, each page still explains its method and shows the worked example as static HTML.
-- **URLs:** `trailingSlash: true`, lowercase, hyphenated English slugs, one canonical per page (`https://buildcalc.netlify.app/brick-quantity-calculator/`). Query strings used for shared state are excluded from the canonical.
+- **URLs:** `trailingSlash: true`, lowercase, hyphenated English slugs, one canonical per page (`https://toolvanta-buildcalc.netlify.app/brick-quantity-calculator/`). Query strings used for shared state are excluded from the canonical.
 - **Robots and sitemap:** `app/robots.ts` allows all and points to `/sitemap.xml`. `app/sitemap.ts` lists only `ready: true` tools, blog posts, about, contact, legal pages and sponsors, with real `lastModified` dates and hreflang alternates. Coming-soon tools are `noindex` and left out of the sitemap and menu.
 - **Metadata:** Open Graph and Twitter `summary_large_image` on every page, with a generated 1200 x 630 OG image per tool: stone background, ruler edge, tool name in Oswald, and a small line drawing of the element (wall, slab, bar).
 - **JSON-LD:**
@@ -799,4 +799,4 @@ Lengths below were counted; titles are 60 characters or fewer and descriptions 1
 - [ ] Lighthouse CI 95 or more in all categories on home and three tool pages.
 - [ ] About, contact, privacy, cookie, terms, disclaimer and sponsors pages live; sponsor list on every tool.
 - [ ] Two blog posts published with verified figures.
-- [ ] Deployed to https://buildcalc.netlify.app and checked by hand on a phone.
+- [ ] Deployed to https://toolvanta-buildcalc.netlify.app and checked by hand on a phone.

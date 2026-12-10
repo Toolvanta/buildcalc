@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Construction Calculator",
   tagline: "Free Construction Calculator tools that run in your browser",
   description: "Construction Calculator for home builders, contractors and plot owners: Land unit converter, Construction cost estimator, Brick quantity calculator, Cement and sand calculator, Steel (sariya) weight calculator, Staircase calculator, Roof slab concrete calculator, Plot sketch maker, Boring/borewell cost estimator, Plaster thickness calculator, Marble/granite cost calculator, Column and beam concrete calculator, Boundary wall cost calculator, House construction timeline planner, Labour cost estimator. Free tools that run in your browser — your files never leave your device.",
-  url: "https://buildcalc.netlify.app",
+  url: "https://toolvanta-buildcalc.netlify.app",
   theme: { accent: "#e07bea" },
   tools: [
     {
